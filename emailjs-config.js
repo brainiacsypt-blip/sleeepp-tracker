@@ -14,7 +14,7 @@
 
 const EMAILJS_CONFIG = {
     USER_ID: 'SCAFSmqyFb38NmhFv', // Get from EmailJS Dashboard
-    SERVICE_ID: 'service_x3zp63v',   // Get from EmailJS Email Service
+    SERVICE_ID: 'service_y7larkf',   // Get from EmailJS Email Service
     TEMPLATE_START_ID: 'template_965u2j7', // Template for sleep start
     TEMPLATE_END_ID: 'template_6a2ane8',     // Template for sleep end
     TO_EMAIL: 'Vishal165610@gmail.com',
